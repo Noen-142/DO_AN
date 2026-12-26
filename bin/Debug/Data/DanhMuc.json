@@ -1,0 +1,27 @@
+[
+  {
+    "MaDanhMuc": 1,
+    "TenDanhMuc": "\u0102n U\u1ED1ng",
+    "LoaiDanhMuc": "Chi"
+  },
+  {
+    "MaDanhMuc": 2,
+    "TenDanhMuc": "\u0110i L\u1EA1i",
+    "LoaiDanhMuc": "Chi"
+  },
+  {
+    "MaDanhMuc": 3,
+    "TenDanhMuc": "Mua S\u1EAFm",
+    "LoaiDanhMuc": "Chi"
+  },
+  {
+    "MaDanhMuc": 4,
+    "TenDanhMuc": "H\u00F3a \u0110\u01A1n",
+    "LoaiDanhMuc": "Chi"
+  },
+  {
+    "MaDanhMuc": 6,
+    "TenDanhMuc": "th\u01B0\u1EDFng",
+    "LoaiDanhMuc": "Thu"
+  }
+]
