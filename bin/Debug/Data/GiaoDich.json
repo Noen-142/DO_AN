@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "MaGiaoDich": 1,
+    "LoaiGiaoDich": "Chi",
+    "MaDanhMuc": 1,
+    "SoTien": 12121,
+    "NgayGiaoDich": "2026-12-27T00:00:00+07:00",
+    "GhiChu": ""
+  },
+  {
+    "MaGiaoDich": 2,
+    "LoaiGiaoDich": "Chi",
+    "MaDanhMuc": 1,
+    "SoTien": 312313,
+    "NgayGiaoDich": "2026-12-27T00:00:00+07:00",
+    "GhiChu": ""
+  },
+  {
+    "MaGiaoDich": 3,
+    "LoaiGiaoDich": "Chi",
+    "MaDanhMuc": 1,
+    "SoTien": 12313,
+    "NgayGiaoDich": "2026-12-27T00:00:00+07:00",
+    "GhiChu": ""
+  }
+]

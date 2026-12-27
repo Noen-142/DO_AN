@@ -28,21 +28,21 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle27 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle28 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle29 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle30 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle31 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle32 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle33 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle34 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle25 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle26 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle35 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle36 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lblTieuDe = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
@@ -54,36 +54,6 @@
             this.btnGiaoDich = new System.Windows.Forms.Button();
             this.btnTongQuan = new System.Windows.Forms.Button();
             this.pnlNoiDung = new System.Windows.Forms.Panel();
-            this.pnlThongKe = new System.Windows.Forms.Panel();
-            this.dgvTheoDanhMuc = new System.Windows.Forms.DataGridView();
-            this.colDoanh = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colLoai = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colTongTien = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.groupBox5 = new System.Windows.Forms.GroupBox();
-            this.btnXemThongKe = new System.Windows.Forms.Button();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.label25 = new System.Windows.Forms.Label();
-            this.lblChenhLech = new System.Windows.Forms.Label();
-            this.dtpThongKeDen = new System.Windows.Forms.DateTimePicker();
-            this.panel7 = new System.Windows.Forms.Panel();
-            this.label23 = new System.Windows.Forms.Label();
-            this.lblThongKeChi = new System.Windows.Forms.Label();
-            this.dtpThongKeTu = new System.Windows.Forms.DateTimePicker();
-            this.panel8 = new System.Windows.Forms.Panel();
-            this.label24 = new System.Windows.Forms.Label();
-            this.lblThongKeThu = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.label19 = new System.Windows.Forms.Label();
-            this.pnlBaoCao = new System.Windows.Forms.Panel();
-            this.dgvBaoCao = new System.Windows.Forms.DataGridView();
-            this.btnXuatCSV = new System.Windows.Forms.Button();
-            this.chartBaoCao = new System.Windows.Forms.DataVisualization.Charting.Chart();
-            this.groupBox6 = new System.Windows.Forms.GroupBox();
-            this.btnXemBaoCao = new System.Windows.Forms.Button();
-            this.dtpBaoCaoDen = new System.Windows.Forms.DateTimePicker();
-            this.label27 = new System.Windows.Forms.Label();
-            this.dtpBaoCaoTu = new System.Windows.Forms.DateTimePicker();
-            this.label26 = new System.Windows.Forms.Label();
             this.pnlSaoLuu = new System.Windows.Forms.Panel();
             this.goupbox7 = new System.Windows.Forms.GroupBox();
             this.btnKhoiPhucDuLieu = new System.Windows.Forms.Button();
@@ -171,21 +141,41 @@
             this.cboDanhMucChi = new System.Windows.Forms.ComboBox();
             this.label17 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
+            this.pnlThongKe = new System.Windows.Forms.Panel();
+            this.dgvTheoDanhMuc = new System.Windows.Forms.DataGridView();
+            this.colDoanh = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colLoai = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTongTien = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.btnXemThongKe = new System.Windows.Forms.Button();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.label25 = new System.Windows.Forms.Label();
+            this.lblChenhLech = new System.Windows.Forms.Label();
+            this.dtpThongKeDen = new System.Windows.Forms.DateTimePicker();
+            this.panel7 = new System.Windows.Forms.Panel();
+            this.label23 = new System.Windows.Forms.Label();
+            this.lblThongKeChi = new System.Windows.Forms.Label();
+            this.dtpThongKeTu = new System.Windows.Forms.DateTimePicker();
+            this.panel8 = new System.Windows.Forms.Panel();
+            this.label24 = new System.Windows.Forms.Label();
+            this.lblThongKeThu = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
+            this.label19 = new System.Windows.Forms.Label();
+            this.pnlBaoCao = new System.Windows.Forms.Panel();
+            this.dgvBaoCao = new System.Windows.Forms.DataGridView();
+            this.btnXuatCSV = new System.Windows.Forms.Button();
+            this.chartBaoCao = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this.groupBox6 = new System.Windows.Forms.GroupBox();
+            this.btnXemBaoCao = new System.Windows.Forms.Button();
+            this.dtpBaoCaoDen = new System.Windows.Forms.DateTimePicker();
+            this.label27 = new System.Windows.Forms.Label();
+            this.dtpBaoCaoTu = new System.Windows.Forms.DateTimePicker();
+            this.label26 = new System.Windows.Forms.Label();
             this.dlgThuMuc = new System.Windows.Forms.FolderBrowserDialog();
             this.dlgMoFile = new System.Windows.Forms.OpenFileDialog();
             this.pnlHeader.SuspendLayout();
             this.panel2.SuspendLayout();
             this.pnlNoiDung.SuspendLayout();
-            this.pnlThongKe.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvTheoDanhMuc)).BeginInit();
-            this.groupBox5.SuspendLayout();
-            this.panel6.SuspendLayout();
-            this.panel7.SuspendLayout();
-            this.panel8.SuspendLayout();
-            this.pnlBaoCao.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvBaoCao)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.chartBaoCao)).BeginInit();
-            this.groupBox6.SuspendLayout();
             this.pnlSaoLuu.SuspendLayout();
             this.goupbox7.SuspendLayout();
             this.pnlDanhMuc.SuspendLayout();
@@ -206,6 +196,16 @@
             this.groupBox4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudNam)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudThang)).BeginInit();
+            this.pnlThongKe.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTheoDanhMuc)).BeginInit();
+            this.groupBox5.SuspendLayout();
+            this.panel6.SuspendLayout();
+            this.panel7.SuspendLayout();
+            this.panel8.SuspendLayout();
+            this.pnlBaoCao.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvBaoCao)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartBaoCao)).BeginInit();
+            this.groupBox6.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnlHeader
@@ -376,372 +376,18 @@
             // pnlNoiDung
             // 
             this.pnlNoiDung.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.pnlNoiDung.Controls.Add(this.pnlThongKe);
+            this.pnlNoiDung.Controls.Add(this.pnlBaoCao);
             this.pnlNoiDung.Controls.Add(this.pnlSaoLuu);
             this.pnlNoiDung.Controls.Add(this.pnlDanhMuc);
             this.pnlNoiDung.Controls.Add(this.pnlGiaoDich);
             this.pnlNoiDung.Controls.Add(this.pnlTongQuan);
             this.pnlNoiDung.Controls.Add(this.pnlNganSach);
-            this.pnlNoiDung.Controls.Add(this.pnlThongKe);
-            this.pnlNoiDung.Controls.Add(this.pnlBaoCao);
             this.pnlNoiDung.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlNoiDung.Location = new System.Drawing.Point(112, 50);
             this.pnlNoiDung.Name = "pnlNoiDung";
             this.pnlNoiDung.Size = new System.Drawing.Size(1359, 686);
             this.pnlNoiDung.TabIndex = 0;
-            // 
-            // pnlThongKe
-            // 
-            this.pnlThongKe.BackColor = System.Drawing.Color.White;
-            this.pnlThongKe.Controls.Add(this.dgvTheoDanhMuc);
-            this.pnlThongKe.Controls.Add(this.groupBox5);
-            this.pnlThongKe.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlThongKe.Location = new System.Drawing.Point(0, 0);
-            this.pnlThongKe.Name = "pnlThongKe";
-            this.pnlThongKe.Padding = new System.Windows.Forms.Padding(13);
-            this.pnlThongKe.Size = new System.Drawing.Size(1359, 686);
-            this.pnlThongKe.TabIndex = 0;
-            // 
-            // dgvTheoDanhMuc
-            // 
-            this.dgvTheoDanhMuc.AllowUserToAddRows = false;
-            dataGridViewCellStyle9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvTheoDanhMuc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle9;
-            this.dgvTheoDanhMuc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvTheoDanhMuc.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle10.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle10.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle10.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle10.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle10.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle10.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvTheoDanhMuc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
-            this.dgvTheoDanhMuc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvTheoDanhMuc.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.colDoanh,
-            this.colLoai,
-            this.colTongTien});
-            this.dgvTheoDanhMuc.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dgvTheoDanhMuc.EnableHeadersVisualStyles = false;
-            this.dgvTheoDanhMuc.Location = new System.Drawing.Point(13, 210);
-            this.dgvTheoDanhMuc.Name = "dgvTheoDanhMuc";
-            this.dgvTheoDanhMuc.ReadOnly = true;
-            this.dgvTheoDanhMuc.RowHeadersVisible = false;
-            this.dgvTheoDanhMuc.RowHeadersWidth = 82;
-            this.dgvTheoDanhMuc.RowTemplate.Height = 33;
-            this.dgvTheoDanhMuc.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvTheoDanhMuc.Size = new System.Drawing.Size(1333, 463);
-            this.dgvTheoDanhMuc.TabIndex = 8;
-            // 
-            // colDoanh
-            // 
-            this.colDoanh.HeaderText = "Danh Mục";
-            this.colDoanh.MinimumWidth = 10;
-            this.colDoanh.Name = "colDoanh";
-            this.colDoanh.ReadOnly = true;
-            // 
-            // colLoai
-            // 
-            this.colLoai.HeaderText = "Loại";
-            this.colLoai.MinimumWidth = 10;
-            this.colLoai.Name = "colLoai";
-            this.colLoai.ReadOnly = true;
-            // 
-            // colTongTien
-            // 
-            this.colTongTien.HeaderText = "Tổng Tiền";
-            this.colTongTien.MinimumWidth = 10;
-            this.colTongTien.Name = "colTongTien";
-            this.colTongTien.ReadOnly = true;
-            // 
-            // groupBox5
-            // 
-            this.groupBox5.Controls.Add(this.btnXemThongKe);
-            this.groupBox5.Controls.Add(this.panel6);
-            this.groupBox5.Controls.Add(this.dtpThongKeDen);
-            this.groupBox5.Controls.Add(this.panel7);
-            this.groupBox5.Controls.Add(this.dtpThongKeTu);
-            this.groupBox5.Controls.Add(this.panel8);
-            this.groupBox5.Controls.Add(this.label18);
-            this.groupBox5.Controls.Add(this.label19);
-            this.groupBox5.Dock = System.Windows.Forms.DockStyle.Top;
-            this.groupBox5.Location = new System.Drawing.Point(13, 13);
-            this.groupBox5.Name = "groupBox5";
-            this.groupBox5.Size = new System.Drawing.Size(1333, 197);
-            this.groupBox5.TabIndex = 7;
-            this.groupBox5.TabStop = false;
-            this.groupBox5.Text = "Mốc Thơi Gian";
-            // 
-            // btnXemThongKe
-            // 
-            this.btnXemThongKe.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            this.btnXemThongKe.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnXemThongKe.ForeColor = System.Drawing.Color.White;
-            this.btnXemThongKe.Location = new System.Drawing.Point(677, 35);
-            this.btnXemThongKe.Name = "btnXemThongKe";
-            this.btnXemThongKe.Size = new System.Drawing.Size(163, 51);
-            this.btnXemThongKe.TabIndex = 8;
-            this.btnXemThongKe.Text = "Thống Kê";
-            this.btnXemThongKe.UseCompatibleTextRendering = true;
-            this.btnXemThongKe.UseVisualStyleBackColor = false;
-            // 
-            // panel6
-            // 
-            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.panel6.Controls.Add(this.label25);
-            this.panel6.Controls.Add(this.lblChenhLech);
-            this.panel6.Location = new System.Drawing.Point(680, 115);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(222, 59);
-            this.panel6.TabIndex = 4;
-            // 
-            // label25
-            // 
-            this.label25.AutoSize = true;
-            this.label25.ForeColor = System.Drawing.Color.Gray;
-            this.label25.Location = new System.Drawing.Point(1, 0);
-            this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(162, 37);
-            this.label25.TabIndex = 0;
-            this.label25.Text = "Chênh Lệch";
-            // 
-            // lblChenhLech
-            // 
-            this.lblChenhLech.AutoSize = true;
-            this.lblChenhLech.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(122)))), ((int)(((byte)(114)))));
-            this.lblChenhLech.Location = new System.Drawing.Point(3, 30);
-            this.lblChenhLech.Name = "lblChenhLech";
-            this.lblChenhLech.Size = new System.Drawing.Size(162, 37);
-            this.lblChenhLech.TabIndex = 0;
-            this.lblChenhLech.Text = "Chênh Lệch";
-            // 
-            // dtpThongKeDen
-            // 
-            this.dtpThongKeDen.Location = new System.Drawing.Point(403, 50);
-            this.dtpThongKeDen.Name = "dtpThongKeDen";
-            this.dtpThongKeDen.Size = new System.Drawing.Size(200, 43);
-            this.dtpThongKeDen.TabIndex = 0;
-            this.dtpThongKeDen.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
-            // 
-            // panel7
-            // 
-            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.panel7.Controls.Add(this.label23);
-            this.panel7.Controls.Add(this.lblThongKeChi);
-            this.panel7.Location = new System.Drawing.Point(400, 115);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(222, 59);
-            this.panel7.TabIndex = 5;
-            // 
-            // label23
-            // 
-            this.label23.AutoSize = true;
-            this.label23.ForeColor = System.Drawing.Color.Gray;
-            this.label23.Location = new System.Drawing.Point(-3, 0);
-            this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(187, 37);
-            this.label23.TabIndex = 0;
-            this.label23.Text = "Thống Kê Chi";
-            // 
-            // lblThongKeChi
-            // 
-            this.lblThongKeChi.AutoSize = true;
-            this.lblThongKeChi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(229)))), ((int)(((byte)(83)))), ((int)(((byte)(75)))));
-            this.lblThongKeChi.Location = new System.Drawing.Point(-3, 28);
-            this.lblThongKeChi.Name = "lblThongKeChi";
-            this.lblThongKeChi.Size = new System.Drawing.Size(187, 37);
-            this.lblThongKeChi.TabIndex = 0;
-            this.lblThongKeChi.Text = "Thống Kê Chi";
-            // 
-            // dtpThongKeTu
-            // 
-            this.dtpThongKeTu.Location = new System.Drawing.Point(182, 46);
-            this.dtpThongKeTu.Name = "dtpThongKeTu";
-            this.dtpThongKeTu.Size = new System.Drawing.Size(200, 43);
-            this.dtpThongKeTu.TabIndex = 0;
-            this.dtpThongKeTu.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
-            // 
-            // panel8
-            // 
-            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.panel8.Controls.Add(this.label24);
-            this.panel8.Controls.Add(this.lblThongKeThu);
-            this.panel8.Location = new System.Drawing.Point(128, 115);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(222, 59);
-            this.panel8.TabIndex = 6;
-            // 
-            // label24
-            // 
-            this.label24.AutoSize = true;
-            this.label24.ForeColor = System.Drawing.Color.Gray;
-            this.label24.Location = new System.Drawing.Point(1, 0);
-            this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(194, 37);
-            this.label24.TabIndex = 0;
-            this.label24.Text = "Thống Kê Thu";
-            // 
-            // lblThongKeThu
-            // 
-            this.lblThongKeThu.AutoSize = true;
-            this.lblThongKeThu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(158)))), ((int)(((byte)(91)))));
-            this.lblThongKeThu.Location = new System.Drawing.Point(3, 30);
-            this.lblThongKeThu.Name = "lblThongKeThu";
-            this.lblThongKeThu.Size = new System.Drawing.Size(194, 37);
-            this.lblThongKeThu.TabIndex = 0;
-            this.lblThongKeThu.Text = "Thống Kê Thu";
-            // 
-            // label18
-            // 
-            this.label18.AutoSize = true;
-            this.label18.Location = new System.Drawing.Point(179, 16);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(126, 37);
-            this.label18.TabIndex = 1;
-            this.label18.Text = "Từ Ngày";
-            // 
-            // label19
-            // 
-            this.label19.AutoSize = true;
-            this.label19.Location = new System.Drawing.Point(396, 16);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(143, 37);
-            this.label19.TabIndex = 1;
-            this.label19.Text = "Đến Ngày";
-            // 
-            // pnlBaoCao
-            // 
-            this.pnlBaoCao.BackColor = System.Drawing.Color.White;
-            this.pnlBaoCao.Controls.Add(this.dgvBaoCao);
-            this.pnlBaoCao.Controls.Add(this.btnXuatCSV);
-            this.pnlBaoCao.Controls.Add(this.chartBaoCao);
-            this.pnlBaoCao.Controls.Add(this.groupBox6);
-            this.pnlBaoCao.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlBaoCao.Location = new System.Drawing.Point(0, 0);
-            this.pnlBaoCao.Name = "pnlBaoCao";
-            this.pnlBaoCao.Padding = new System.Windows.Forms.Padding(13);
-            this.pnlBaoCao.Size = new System.Drawing.Size(1359, 686);
-            this.pnlBaoCao.TabIndex = 0;
-            // 
-            // dgvBaoCao
-            // 
-            this.dgvBaoCao.AllowUserToAddRows = false;
-            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvBaoCao.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle11;
-            this.dgvBaoCao.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgvBaoCao.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvBaoCao.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle12;
-            this.dgvBaoCao.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvBaoCao.EnableHeadersVisualStyles = false;
-            this.dgvBaoCao.Location = new System.Drawing.Point(13, 153);
-            this.dgvBaoCao.Name = "dgvBaoCao";
-            this.dgvBaoCao.ReadOnly = true;
-            this.dgvBaoCao.RowHeadersVisible = false;
-            this.dgvBaoCao.RowHeadersWidth = 82;
-            this.dgvBaoCao.RowTemplate.Height = 33;
-            this.dgvBaoCao.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvBaoCao.Size = new System.Drawing.Size(602, 516);
-            this.dgvBaoCao.TabIndex = 9;
-            // 
-            // btnXuatCSV
-            // 
-            this.btnXuatCSV.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            this.btnXuatCSV.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnXuatCSV.ForeColor = System.Drawing.Color.White;
-            this.btnXuatCSV.Location = new System.Drawing.Point(630, 531);
-            this.btnXuatCSV.Name = "btnXuatCSV";
-            this.btnXuatCSV.Size = new System.Drawing.Size(138, 48);
-            this.btnXuatCSV.TabIndex = 8;
-            this.btnXuatCSV.Text = "Xuất CSV";
-            this.btnXuatCSV.UseCompatibleTextRendering = true;
-            this.btnXuatCSV.UseVisualStyleBackColor = false;
-            this.btnXuatCSV.Click += new System.EventHandler(this.btnXuatCSV_Click);
-            // 
-            // chartBaoCao
-            // 
-            chartArea1.Name = "ChartArea1";
-            this.chartBaoCao.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            this.chartBaoCao.Legends.Add(legend1);
-            this.chartBaoCao.Location = new System.Drawing.Point(630, 210);
-            this.chartBaoCao.Name = "chartBaoCao";
-            series1.ChartArea = "ChartArea1";
-            series1.Legend = "Legend1";
-            series1.Name = "Series1";
-            this.chartBaoCao.Series.Add(series1);
-            this.chartBaoCao.Size = new System.Drawing.Size(446, 300);
-            this.chartBaoCao.TabIndex = 4;
-            this.chartBaoCao.Text = "chart1";
-            // 
-            // groupBox6
-            // 
-            this.groupBox6.Controls.Add(this.btnXemBaoCao);
-            this.groupBox6.Controls.Add(this.dtpBaoCaoDen);
-            this.groupBox6.Controls.Add(this.label27);
-            this.groupBox6.Controls.Add(this.dtpBaoCaoTu);
-            this.groupBox6.Controls.Add(this.label26);
-            this.groupBox6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.groupBox6.Location = new System.Drawing.Point(13, 13);
-            this.groupBox6.Name = "groupBox6";
-            this.groupBox6.Size = new System.Drawing.Size(1333, 122);
-            this.groupBox6.TabIndex = 3;
-            this.groupBox6.TabStop = false;
-            this.groupBox6.Text = "Khoảng Thời Gian";
-            // 
-            // btnXemBaoCao
-            // 
-            this.btnXemBaoCao.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            this.btnXemBaoCao.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnXemBaoCao.ForeColor = System.Drawing.Color.White;
-            this.btnXemBaoCao.Location = new System.Drawing.Point(573, 52);
-            this.btnXemBaoCao.Name = "btnXemBaoCao";
-            this.btnXemBaoCao.Size = new System.Drawing.Size(100, 48);
-            this.btnXemBaoCao.TabIndex = 7;
-            this.btnXemBaoCao.Text = "Xem";
-            this.btnXemBaoCao.UseCompatibleTextRendering = true;
-            this.btnXemBaoCao.UseVisualStyleBackColor = false;
-            this.btnXemBaoCao.Click += new System.EventHandler(this.btnXemBaoCao_Click);
-            // 
-            // dtpBaoCaoDen
-            // 
-            this.dtpBaoCaoDen.Location = new System.Drawing.Point(309, 62);
-            this.dtpBaoCaoDen.Name = "dtpBaoCaoDen";
-            this.dtpBaoCaoDen.Size = new System.Drawing.Size(200, 43);
-            this.dtpBaoCaoDen.TabIndex = 0;
-            this.dtpBaoCaoDen.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
-            // 
-            // label27
-            // 
-            this.label27.AutoSize = true;
-            this.label27.Location = new System.Drawing.Point(62, 31);
-            this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(126, 37);
-            this.label27.TabIndex = 2;
-            this.label27.Text = "Từ Ngày";
-            // 
-            // dtpBaoCaoTu
-            // 
-            this.dtpBaoCaoTu.Location = new System.Drawing.Point(71, 62);
-            this.dtpBaoCaoTu.Name = "dtpBaoCaoTu";
-            this.dtpBaoCaoTu.Size = new System.Drawing.Size(200, 43);
-            this.dtpBaoCaoTu.TabIndex = 0;
-            this.dtpBaoCaoTu.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
-            // 
-            // label26
-            // 
-            this.label26.AutoSize = true;
-            this.label26.Location = new System.Drawing.Point(302, 33);
-            this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(143, 37);
-            this.label26.TabIndex = 2;
-            this.label26.Text = "Đến Ngày";
             // 
             // pnlSaoLuu
             // 
@@ -850,18 +496,18 @@
             // dgvDanhMuc
             // 
             this.dgvDanhMuc.AllowUserToAddRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvDanhMuc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle27.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvDanhMuc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle27;
             this.dgvDanhMuc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvDanhMuc.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvDanhMuc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle28.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle28.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle28.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle28.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle28.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle28.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle28.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvDanhMuc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle28;
             this.dgvDanhMuc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvDanhMuc.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvDanhMuc.EnableHeadersVisualStyles = false;
@@ -988,18 +634,18 @@
             // dgvGiaoDich
             // 
             this.dgvGiaoDich.AllowUserToAddRows = false;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvGiaoDich.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle29.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvGiaoDich.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle29;
             this.dgvGiaoDich.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvGiaoDich.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle4.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle4.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvGiaoDich.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle30.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle30.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle30.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle30.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle30.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle30.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle30.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvGiaoDich.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle30;
             this.dgvGiaoDich.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvGiaoDich.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colMa,
@@ -1322,6 +968,7 @@
             this.cboLoai.Name = "cboLoai";
             this.cboLoai.Size = new System.Drawing.Size(56, 45);
             this.cboLoai.TabIndex = 1;
+            this.cboLoai.SelectedIndexChanged += new System.EventHandler(this.cboLoai_SelectedIndexChanged);
             // 
             // label6
             // 
@@ -1383,18 +1030,18 @@
             // dgvGiaoDichGanDay
             // 
             this.dgvGiaoDichGanDay.AllowUserToAddRows = false;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvGiaoDichGanDay.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle31.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvGiaoDichGanDay.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle31;
             this.dgvGiaoDichGanDay.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvGiaoDichGanDay.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvGiaoDichGanDay.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle32.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle32.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle32.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle32.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle32.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle32.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle32.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvGiaoDichGanDay.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle32;
             this.dgvGiaoDichGanDay.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvGiaoDichGanDay.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvGiaoDichGanDay.EnableHeadersVisualStyles = false;
@@ -1541,18 +1188,18 @@
             // dgvNganSach
             // 
             this.dgvNganSach.AllowUserToAddRows = false;
-            dataGridViewCellStyle7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
-            this.dgvNganSach.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle33.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvNganSach.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle33;
             this.dgvNganSach.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvNganSach.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvNganSach.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle34.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle34.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle34.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle34.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle34.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle34.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle34.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvNganSach.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle34;
             this.dgvNganSach.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvNganSach.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colDanhMuc,
@@ -1777,6 +1424,361 @@
             this.label15.TabIndex = 11;
             this.label15.Text = "Tháng";
             // 
+            // pnlThongKe
+            // 
+            this.pnlThongKe.BackColor = System.Drawing.Color.White;
+            this.pnlThongKe.Controls.Add(this.dgvTheoDanhMuc);
+            this.pnlThongKe.Controls.Add(this.groupBox5);
+            this.pnlThongKe.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlThongKe.Location = new System.Drawing.Point(0, 0);
+            this.pnlThongKe.Name = "pnlThongKe";
+            this.pnlThongKe.Padding = new System.Windows.Forms.Padding(13);
+            this.pnlThongKe.Size = new System.Drawing.Size(1359, 686);
+            this.pnlThongKe.TabIndex = 0;
+            // 
+            // dgvTheoDanhMuc
+            // 
+            this.dgvTheoDanhMuc.AllowUserToAddRows = false;
+            dataGridViewCellStyle25.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvTheoDanhMuc.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle25;
+            this.dgvTheoDanhMuc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvTheoDanhMuc.BackgroundColor = System.Drawing.Color.White;
+            dataGridViewCellStyle26.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle26.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle26.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle26.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle26.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle26.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle26.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvTheoDanhMuc.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle26;
+            this.dgvTheoDanhMuc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvTheoDanhMuc.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colDoanh,
+            this.colLoai,
+            this.colTongTien});
+            this.dgvTheoDanhMuc.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvTheoDanhMuc.EnableHeadersVisualStyles = false;
+            this.dgvTheoDanhMuc.Location = new System.Drawing.Point(13, 210);
+            this.dgvTheoDanhMuc.Name = "dgvTheoDanhMuc";
+            this.dgvTheoDanhMuc.ReadOnly = true;
+            this.dgvTheoDanhMuc.RowHeadersVisible = false;
+            this.dgvTheoDanhMuc.RowHeadersWidth = 82;
+            this.dgvTheoDanhMuc.RowTemplate.Height = 33;
+            this.dgvTheoDanhMuc.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvTheoDanhMuc.Size = new System.Drawing.Size(1333, 463);
+            this.dgvTheoDanhMuc.TabIndex = 8;
+            // 
+            // colDoanh
+            // 
+            this.colDoanh.HeaderText = "Danh Mục";
+            this.colDoanh.MinimumWidth = 10;
+            this.colDoanh.Name = "colDoanh";
+            this.colDoanh.ReadOnly = true;
+            // 
+            // colLoai
+            // 
+            this.colLoai.HeaderText = "Loại";
+            this.colLoai.MinimumWidth = 10;
+            this.colLoai.Name = "colLoai";
+            this.colLoai.ReadOnly = true;
+            // 
+            // colTongTien
+            // 
+            this.colTongTien.HeaderText = "Tổng Tiền";
+            this.colTongTien.MinimumWidth = 10;
+            this.colTongTien.Name = "colTongTien";
+            this.colTongTien.ReadOnly = true;
+            // 
+            // groupBox5
+            // 
+            this.groupBox5.Controls.Add(this.btnXemThongKe);
+            this.groupBox5.Controls.Add(this.panel6);
+            this.groupBox5.Controls.Add(this.dtpThongKeDen);
+            this.groupBox5.Controls.Add(this.panel7);
+            this.groupBox5.Controls.Add(this.dtpThongKeTu);
+            this.groupBox5.Controls.Add(this.panel8);
+            this.groupBox5.Controls.Add(this.label18);
+            this.groupBox5.Controls.Add(this.label19);
+            this.groupBox5.Dock = System.Windows.Forms.DockStyle.Top;
+            this.groupBox5.Location = new System.Drawing.Point(13, 13);
+            this.groupBox5.Name = "groupBox5";
+            this.groupBox5.Size = new System.Drawing.Size(1333, 197);
+            this.groupBox5.TabIndex = 7;
+            this.groupBox5.TabStop = false;
+            this.groupBox5.Text = "Mốc Thơi Gian";
+            // 
+            // btnXemThongKe
+            // 
+            this.btnXemThongKe.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            this.btnXemThongKe.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnXemThongKe.ForeColor = System.Drawing.Color.White;
+            this.btnXemThongKe.Location = new System.Drawing.Point(677, 35);
+            this.btnXemThongKe.Name = "btnXemThongKe";
+            this.btnXemThongKe.Size = new System.Drawing.Size(163, 51);
+            this.btnXemThongKe.TabIndex = 8;
+            this.btnXemThongKe.Text = "Thống Kê";
+            this.btnXemThongKe.UseCompatibleTextRendering = true;
+            this.btnXemThongKe.UseVisualStyleBackColor = false;
+            this.btnXemThongKe.Click += new System.EventHandler(this.btnXemThongKe_Click);
+            // 
+            // panel6
+            // 
+            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.panel6.Controls.Add(this.label25);
+            this.panel6.Controls.Add(this.lblChenhLech);
+            this.panel6.Location = new System.Drawing.Point(680, 115);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(222, 59);
+            this.panel6.TabIndex = 4;
+            // 
+            // label25
+            // 
+            this.label25.AutoSize = true;
+            this.label25.ForeColor = System.Drawing.Color.Gray;
+            this.label25.Location = new System.Drawing.Point(1, 0);
+            this.label25.Name = "label25";
+            this.label25.Size = new System.Drawing.Size(162, 37);
+            this.label25.TabIndex = 0;
+            this.label25.Text = "Chênh Lệch";
+            // 
+            // lblChenhLech
+            // 
+            this.lblChenhLech.AutoSize = true;
+            this.lblChenhLech.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(122)))), ((int)(((byte)(114)))));
+            this.lblChenhLech.Location = new System.Drawing.Point(3, 30);
+            this.lblChenhLech.Name = "lblChenhLech";
+            this.lblChenhLech.Size = new System.Drawing.Size(162, 37);
+            this.lblChenhLech.TabIndex = 0;
+            this.lblChenhLech.Text = "Chênh Lệch";
+            // 
+            // dtpThongKeDen
+            // 
+            this.dtpThongKeDen.Location = new System.Drawing.Point(403, 50);
+            this.dtpThongKeDen.Name = "dtpThongKeDen";
+            this.dtpThongKeDen.Size = new System.Drawing.Size(200, 43);
+            this.dtpThongKeDen.TabIndex = 0;
+            this.dtpThongKeDen.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
+            // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.panel7.Controls.Add(this.label23);
+            this.panel7.Controls.Add(this.lblThongKeChi);
+            this.panel7.Location = new System.Drawing.Point(400, 115);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(222, 59);
+            this.panel7.TabIndex = 5;
+            // 
+            // label23
+            // 
+            this.label23.AutoSize = true;
+            this.label23.ForeColor = System.Drawing.Color.Gray;
+            this.label23.Location = new System.Drawing.Point(-3, 0);
+            this.label23.Name = "label23";
+            this.label23.Size = new System.Drawing.Size(187, 37);
+            this.label23.TabIndex = 0;
+            this.label23.Text = "Thống Kê Chi";
+            // 
+            // lblThongKeChi
+            // 
+            this.lblThongKeChi.AutoSize = true;
+            this.lblThongKeChi.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(229)))), ((int)(((byte)(83)))), ((int)(((byte)(75)))));
+            this.lblThongKeChi.Location = new System.Drawing.Point(-3, 28);
+            this.lblThongKeChi.Name = "lblThongKeChi";
+            this.lblThongKeChi.Size = new System.Drawing.Size(187, 37);
+            this.lblThongKeChi.TabIndex = 0;
+            this.lblThongKeChi.Text = "Thống Kê Chi";
+            // 
+            // dtpThongKeTu
+            // 
+            this.dtpThongKeTu.Location = new System.Drawing.Point(182, 46);
+            this.dtpThongKeTu.Name = "dtpThongKeTu";
+            this.dtpThongKeTu.Size = new System.Drawing.Size(200, 43);
+            this.dtpThongKeTu.TabIndex = 0;
+            this.dtpThongKeTu.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
+            // 
+            // panel8
+            // 
+            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.panel8.Controls.Add(this.label24);
+            this.panel8.Controls.Add(this.lblThongKeThu);
+            this.panel8.Location = new System.Drawing.Point(128, 115);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(222, 59);
+            this.panel8.TabIndex = 6;
+            // 
+            // label24
+            // 
+            this.label24.AutoSize = true;
+            this.label24.ForeColor = System.Drawing.Color.Gray;
+            this.label24.Location = new System.Drawing.Point(1, 0);
+            this.label24.Name = "label24";
+            this.label24.Size = new System.Drawing.Size(194, 37);
+            this.label24.TabIndex = 0;
+            this.label24.Text = "Thống Kê Thu";
+            // 
+            // lblThongKeThu
+            // 
+            this.lblThongKeThu.AutoSize = true;
+            this.lblThongKeThu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(158)))), ((int)(((byte)(91)))));
+            this.lblThongKeThu.Location = new System.Drawing.Point(3, 30);
+            this.lblThongKeThu.Name = "lblThongKeThu";
+            this.lblThongKeThu.Size = new System.Drawing.Size(194, 37);
+            this.lblThongKeThu.TabIndex = 0;
+            this.lblThongKeThu.Text = "Thống Kê Thu";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Location = new System.Drawing.Point(179, 16);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(126, 37);
+            this.label18.TabIndex = 1;
+            this.label18.Text = "Từ Ngày";
+            // 
+            // label19
+            // 
+            this.label19.AutoSize = true;
+            this.label19.Location = new System.Drawing.Point(396, 16);
+            this.label19.Name = "label19";
+            this.label19.Size = new System.Drawing.Size(143, 37);
+            this.label19.TabIndex = 1;
+            this.label19.Text = "Đến Ngày";
+            // 
+            // pnlBaoCao
+            // 
+            this.pnlBaoCao.BackColor = System.Drawing.Color.White;
+            this.pnlBaoCao.Controls.Add(this.dgvBaoCao);
+            this.pnlBaoCao.Controls.Add(this.btnXuatCSV);
+            this.pnlBaoCao.Controls.Add(this.chartBaoCao);
+            this.pnlBaoCao.Controls.Add(this.groupBox6);
+            this.pnlBaoCao.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlBaoCao.Location = new System.Drawing.Point(0, 0);
+            this.pnlBaoCao.Name = "pnlBaoCao";
+            this.pnlBaoCao.Padding = new System.Windows.Forms.Padding(13);
+            this.pnlBaoCao.Size = new System.Drawing.Size(1359, 686);
+            this.pnlBaoCao.TabIndex = 0;
+            // 
+            // dgvBaoCao
+            // 
+            this.dgvBaoCao.AllowUserToAddRows = false;
+            dataGridViewCellStyle35.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(232)))), ((int)(((byte)(246)))), ((int)(((byte)(244)))));
+            this.dgvBaoCao.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle35;
+            this.dgvBaoCao.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvBaoCao.BackgroundColor = System.Drawing.Color.White;
+            dataGridViewCellStyle36.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle36.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            dataGridViewCellStyle36.Font = new System.Drawing.Font("Segoe UI", 10.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle36.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle36.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle36.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle36.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvBaoCao.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle36;
+            this.dgvBaoCao.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvBaoCao.EnableHeadersVisualStyles = false;
+            this.dgvBaoCao.Location = new System.Drawing.Point(13, 153);
+            this.dgvBaoCao.Name = "dgvBaoCao";
+            this.dgvBaoCao.ReadOnly = true;
+            this.dgvBaoCao.RowHeadersVisible = false;
+            this.dgvBaoCao.RowHeadersWidth = 82;
+            this.dgvBaoCao.RowTemplate.Height = 33;
+            this.dgvBaoCao.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvBaoCao.Size = new System.Drawing.Size(602, 516);
+            this.dgvBaoCao.TabIndex = 9;
+            // 
+            // btnXuatCSV
+            // 
+            this.btnXuatCSV.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            this.btnXuatCSV.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnXuatCSV.ForeColor = System.Drawing.Color.White;
+            this.btnXuatCSV.Location = new System.Drawing.Point(630, 531);
+            this.btnXuatCSV.Name = "btnXuatCSV";
+            this.btnXuatCSV.Size = new System.Drawing.Size(138, 48);
+            this.btnXuatCSV.TabIndex = 8;
+            this.btnXuatCSV.Text = "Xuất CSV";
+            this.btnXuatCSV.UseCompatibleTextRendering = true;
+            this.btnXuatCSV.UseVisualStyleBackColor = false;
+            this.btnXuatCSV.Click += new System.EventHandler(this.btnXuatCSV_Click);
+            // 
+            // chartBaoCao
+            // 
+            chartArea3.Name = "ChartArea1";
+            this.chartBaoCao.ChartAreas.Add(chartArea3);
+            legend3.Name = "Legend1";
+            this.chartBaoCao.Legends.Add(legend3);
+            this.chartBaoCao.Location = new System.Drawing.Point(630, 210);
+            this.chartBaoCao.Name = "chartBaoCao";
+            series3.ChartArea = "ChartArea1";
+            series3.Legend = "Legend1";
+            series3.Name = "Series1";
+            this.chartBaoCao.Series.Add(series3);
+            this.chartBaoCao.Size = new System.Drawing.Size(446, 300);
+            this.chartBaoCao.TabIndex = 4;
+            this.chartBaoCao.Text = "chart1";
+            // 
+            // groupBox6
+            // 
+            this.groupBox6.Controls.Add(this.btnXemBaoCao);
+            this.groupBox6.Controls.Add(this.dtpBaoCaoDen);
+            this.groupBox6.Controls.Add(this.label27);
+            this.groupBox6.Controls.Add(this.dtpBaoCaoTu);
+            this.groupBox6.Controls.Add(this.label26);
+            this.groupBox6.Dock = System.Windows.Forms.DockStyle.Top;
+            this.groupBox6.Location = new System.Drawing.Point(13, 13);
+            this.groupBox6.Name = "groupBox6";
+            this.groupBox6.Size = new System.Drawing.Size(1333, 122);
+            this.groupBox6.TabIndex = 3;
+            this.groupBox6.TabStop = false;
+            this.groupBox6.Text = "Khoảng Thời Gian";
+            // 
+            // btnXemBaoCao
+            // 
+            this.btnXemBaoCao.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(166)))), ((int)(((byte)(154)))));
+            this.btnXemBaoCao.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnXemBaoCao.ForeColor = System.Drawing.Color.White;
+            this.btnXemBaoCao.Location = new System.Drawing.Point(573, 52);
+            this.btnXemBaoCao.Name = "btnXemBaoCao";
+            this.btnXemBaoCao.Size = new System.Drawing.Size(100, 48);
+            this.btnXemBaoCao.TabIndex = 7;
+            this.btnXemBaoCao.Text = "Xem";
+            this.btnXemBaoCao.UseCompatibleTextRendering = true;
+            this.btnXemBaoCao.UseVisualStyleBackColor = false;
+            this.btnXemBaoCao.Click += new System.EventHandler(this.btnXemBaoCao_Click);
+            // 
+            // dtpBaoCaoDen
+            // 
+            this.dtpBaoCaoDen.Location = new System.Drawing.Point(309, 62);
+            this.dtpBaoCaoDen.Name = "dtpBaoCaoDen";
+            this.dtpBaoCaoDen.Size = new System.Drawing.Size(200, 43);
+            this.dtpBaoCaoDen.TabIndex = 0;
+            this.dtpBaoCaoDen.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
+            // 
+            // label27
+            // 
+            this.label27.AutoSize = true;
+            this.label27.Location = new System.Drawing.Point(62, 31);
+            this.label27.Name = "label27";
+            this.label27.Size = new System.Drawing.Size(126, 37);
+            this.label27.TabIndex = 2;
+            this.label27.Text = "Từ Ngày";
+            // 
+            // dtpBaoCaoTu
+            // 
+            this.dtpBaoCaoTu.Location = new System.Drawing.Point(71, 62);
+            this.dtpBaoCaoTu.Name = "dtpBaoCaoTu";
+            this.dtpBaoCaoTu.Size = new System.Drawing.Size(200, 43);
+            this.dtpBaoCaoTu.TabIndex = 0;
+            this.dtpBaoCaoTu.Value = new System.DateTime(2026, 12, 15, 0, 0, 0, 0);
+            // 
+            // label26
+            // 
+            this.label26.AutoSize = true;
+            this.label26.Location = new System.Drawing.Point(302, 33);
+            this.label26.Name = "label26";
+            this.label26.Size = new System.Drawing.Size(143, 37);
+            this.label26.TabIndex = 2;
+            this.label26.Text = "Đến Ngày";
+            // 
             // dlgMoFile
             // 
             this.dlgMoFile.FileName = "openFileDialog1";
@@ -1799,21 +1801,6 @@
             this.pnlHeader.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.pnlNoiDung.ResumeLayout(false);
-            this.pnlThongKe.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvTheoDanhMuc)).EndInit();
-            this.groupBox5.ResumeLayout(false);
-            this.groupBox5.PerformLayout();
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
-            this.panel7.ResumeLayout(false);
-            this.panel7.PerformLayout();
-            this.panel8.ResumeLayout(false);
-            this.panel8.PerformLayout();
-            this.pnlBaoCao.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvBaoCao)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.chartBaoCao)).EndInit();
-            this.groupBox6.ResumeLayout(false);
-            this.groupBox6.PerformLayout();
             this.pnlSaoLuu.ResumeLayout(false);
             this.goupbox7.ResumeLayout(false);
             this.goupbox7.PerformLayout();
@@ -1843,6 +1830,21 @@
             this.groupBox4.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudNam)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudThang)).EndInit();
+            this.pnlThongKe.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvTheoDanhMuc)).EndInit();
+            this.groupBox5.ResumeLayout(false);
+            this.groupBox5.PerformLayout();
+            this.panel6.ResumeLayout(false);
+            this.panel6.PerformLayout();
+            this.panel7.ResumeLayout(false);
+            this.panel7.PerformLayout();
+            this.panel8.ResumeLayout(false);
+            this.panel8.PerformLayout();
+            this.pnlBaoCao.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvBaoCao)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.chartBaoCao)).EndInit();
+            this.groupBox6.ResumeLayout(false);
+            this.groupBox6.PerformLayout();
             this.ResumeLayout(false);
 
         }

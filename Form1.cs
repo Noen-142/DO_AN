@@ -249,6 +249,8 @@ namespace Quan_Ly_Chi_Tieu
             dtpDenNgay.Value = DateTime.Today;
 
             cboLoai.SelectedIndex = 1;      // mặc định "Chi", đồng thời nạp danh mục Chi
+            dgvGiaoDich.Columns["colNgay"].DefaultCellStyle.Format = "dd/MM/yyyy";
+            dgvGiaoDich.Columns["colSoTien"].DefaultCellStyle.Format = "N0";
             NapComboLocDanhMuc();
             LamMoiBangGiaoDich();
         }
@@ -835,6 +837,5 @@ namespace Quan_Ly_Chi_Tieu
             lblTrangThai.Text = "Đã khôi phục lúc " + DateTime.Now.ToString("HH:mm:ss dd/MM/yyyy");
             MessageBox.Show("Khôi phục dữ liệu thành công.", "Thành công");
         }
-
     }
 }

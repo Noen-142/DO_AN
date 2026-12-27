@@ -1,5 +1,5 @@
 [
-  {
+  
     "MaDanhMuc": 1,
     "TenDanhMuc": "\u0102n U\u1ED1ng",
     "LoaiDanhMuc": "Chi"
@@ -20,8 +20,13 @@
     "LoaiDanhMuc": "Chi"
   },
   {
+    "MaDanhMuc": 5,
+    "TenDanhMuc": "L\u01B0\u01A1ng",
+    "LoaiDanhMuc": "Chi"
+  },
+  {
     "MaDanhMuc": 6,
-    "TenDanhMuc": "th\u01B0\u1EDFng",
-    "LoaiDanhMuc": "Thu"
+    "TenDanhMuc": "Th\u01B0\u1EDFng",
+    "LoaiDanhMuc": "Chi"
   }
 ]
